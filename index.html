@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Service Cutoff: Old Android Phones Stop Working with Google Apps</title>
+    <style>
+        :root {
+            --main-txt: #222222;
+            --muted-txt: #555555;
+            --google-blue: #1a73e8;
+            --google-red: #ea4335;
+            --bg-clean: #ffffff;
+            --line-gray: #dddddd;
+            --box-gray: #f9f9f9;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: var(--main-txt);
+            background-color: #f5f5f5;
+            line-height: 1.6;
+            padding: 0;
+        }
+
+        .page-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: var(--bg-clean);
+        }
+
+        /* Top Bar styling */
+        .site-header {
+            border-bottom: 4px solid var(--google-blue);
+            padding: 15px 20px;
+            background: white;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .brand-name {
+            font-size: 22px;
+            font-weight: 900;
+            letter-spacing: -0.5px;
+            color: #111;
+            text-decoration: none;
+        }
+
+        .brand-name span {
+            color: var(--google-blue);
+        }
+
+        /* Main Article Area Layout */
+        .content-layout {
+            display: grid;
+            grid-template-columns: 1fr;
+            padding: 20px;
+            gap: 30px;
+        }
+
+        @media (min-width: 768px) {
+            .content-layout {
+                grid-template-columns: 2fr 1fr;
+                padding: 40px;
+            }
+        }
+
+        /* Headlines */
+        h1 {
+            font-size: 28px;
+            line-height: 1.3;
+            font-weight: 800;
+            margin-bottom: 15px;
+            color: #000;
+        }
+
+        @media (min-width: 768px) {
+            h1 {
+                font-size: 36px;
+            }
+        }
+
+        .article-meta {
+            font-size: 14px;
+            color: var(--muted-txt);
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--line-gray);
+            margin-bottom: 25px;
+        }
+
+        .meta-date {
+            font-weight: bold;
+            color: #000;
+        }
+
+        /* Text Styling */
+        p {
+            font-size: 16px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        h2 {
+            font-size: 22px;
+            margin: 35px 0 15px 0;
+            color: #111;
+        }
+
+        /* Images and Layout Boxes */
+        .story-image {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+            display: block;
+        }
+
+        .image-box {
+            margin: 25px 0;
+            background: var(--box-gray);
+            border: 1px solid var(--line-gray);
+            padding: 8px;
+            border-radius: 6px;
+        }
+
+        .image-caption {
+            font-size: 13px;
+            color: var(--muted-txt);
+            margin-top: 10px;
+            padding: 0 5px 5px 5px;
+            line-height: 1.4;
+        }
+
+        .alert-callout {
+            background-color: #fff5f5;
+            border-left: 5px solid var(--google-red);
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 4px;
+        }
+
+        .alert-callout h3 {
+            color: var(--google-red);
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        /* Sidebar Elements */
+        .sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .sidebar-widget {
+            background: var(--box-gray);
+            border: 1px solid var(--line-gray);
+            padding: 20px;
+            border-radius: 6px;
+        }
+
+        .sidebar-widget h4 {
+            font-size: 16px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #111;
+            padding-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        /* Bullet Points and Lists */
+        ul {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        /* Table Design */
+        .status-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 15px;
+        }
+
+        .status-table th, .status-table td {
+            padding: 12px;
+            border: 1px solid var(--line-gray);
+            text-align: left;
+        }
+
+        .status-table th {
+            background-color: #f1f3f4;
+            font-weight: bold;
+        }
+
+        .badge {
+            background-color: var(--google-red);
+            color: white;
+            padding: 3px 8px;
+            font-size: 12px;
+            font-weight: bold;
+            border-radius: 3px;
+            text-transform: uppercase;
+        }
+
+        footer {
+            background: #222;
+            color: #aaa;
+            padding: 30px 20px;
+            text-align: center;
+            font-size: 13px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="page-container">
+    <!-- Top Header -->
+    <header class="site-header">
+        <a href="#" class="brand-name">Tech<span>Everyday</span></a>
+    </header>
+
+    <!-- Content Area Split -->
+    <div class="content-layout">
+        
+        <!-- Left Side: Main Story -->
+        <main>
+            <h1>Google Drops the Axe: All Google Apps to Stop Working Entirely on Android 10 and Older Phones</h1>
+            
+            <div class="article-meta">
+                By <strong>John Miller</strong> | Technology Reviewer <br>
+                <span>Published: <span class="meta-date">Sunday, May 17, 2026</span></span>
+            </div>
+
+            <!-- Image 1 -->
+            <div class="image-box">
+                <img class="story-image" src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80" alt="Smartphone on a table">
+                <div class="image-caption">Millions of older smartphones running Android 10 or older software software builds will drop offline from Google cloud services completely this season.</div>
+            </div>
+
+            <p>If you are still holding onto an older smartphone, it is time to check your settings page. In a massive change that will affect millions of regular users around the world, Google has confirmed it is completely pulling the plug on its services for any phone running Android 10 or older versions.</p>
+
+            <p>This is not just a standard change where apps simply stop getting cool new features. Google is turning off the master switches on their servers. This means that very soon, every single app made by Google will stop loading, syncing, or working at all on these older devices.</p>
+
+            <div class="alert-callout">
+                <h3>The Hard Cutoff Rule</h3>
+                <p>As of today, May 17, 2026, Google engineers have started testing the system shutdowns. The full lockout will roll out automatically over the coming weeks. Once it hits your device, you will not even be able to log into your Google Account from the phone settings.</p>
+            </div>
+
+            <h2>What Exactly Stops Working?</h2>
+            <p>The short answer is: <strong>Everything from Google.</strong> Because old Android phones rely on a hidden piece of software called "Google Play Services" to talk to the internet, shutting down that main bridge breaks every app built on top of it.</p>
+
+            <p>You won't be able to open the Play Store to download anything new or fix your existing apps. If you try to open your mail, check your directions on a map, or watch a video, the screen will simply get stuck on a loading wheel or throw a generic network connection error message.</p>
+
+            <!-- Image 2 -->
+            <div class="image-box">
+                <img class="story-image" src="https://images.unsplash.com/photo-1546054454-aa26e2b734c7?auto=format&fit=crop&w=800&q=80" alt="Person holding an old mobile phone">
+                <div class="image-caption">Users trying to open daily apps like maps or email will soon see connection errors as Google servers reject access tokens.</div>
+            </div>
+
+            <h2>The App Status Breakdown</h2>
+            <p>Here is what will happen to the most popular everyday apps on an affected phone:</p>
+
+            <table class="status-table">
+                <thead>
+                    <tr>
+                        <th>App Name</th>
+                        <th>What Happens Next</th>
+                        <th>Final Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Gmail</strong></td>
+                        <td>Cannot load your inbox, send new messages, or sync mail alerts.</td>
+                        <td><span class="badge">Blocked</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Google Maps</strong></td>
+                        <td>Maps turn blank. The phone cannot find your GPS location or give routing.</td>
+                        <td><span class="badge">Blocked</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>YouTube</strong></td>
+                        <td>Videos will fail to stream. Your channels and search history vanish.</td>
+                        <td><span class="badge">Blocked</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Google Drive & Photos</strong></td>
+                        <td>Your files and pictures will stop saving to the cloud automatically.</td>
+                        <td><span class="badge">Blocked</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Google Play Store</strong></td>
+                        <td>The app market closes entirely. You cannot update any third-party app.</td>
+                        <td><span class="badge">Blocked</span></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Image 3 -->
+            <div class="image-box">
+                <img class="story-image" src="https://images.unsplash.com/photo-1601524909162-be87252be298?auto=format&fit=crop&w=800&q=80" alt="Data center server racks">
+                <div class="image-caption">Google's main server warehouses are changing their security protocols, making it impossible for old phone models to handshake with cloud accounts safely.</div>
+            </div>
+
+            <h2>Why is Google Doing This Now?</h2>
+            <p>Google says the main reason for this drastic step is online safety and basic security. Android 10 came out way back in 2019. In the tech universe, seven years is an eternity. Older software lacks the modern protection shields needed to stop new, aggressive online scams and hacking methods.</p>
+            
+            <p>Instead of wasting time, money, and programming staff trying to patch up old software systems that very few people still use, Google is choosing to focus all its efforts on modern platforms and artificial intelligence upgrades.</p>
+
+            <h2>What Should You Do?</h2>
+            <p>If you are currently using a phone like the old Samsung Galaxy S10, the original Google Pixel 4, or any budget phone bought around 2020, you should quickly check your phone settings:</p>
+            
+            <ul>
+                <li>Go to your phone's <strong>Settings</strong> menu.</li>
+                <li>Scroll down and tap on <strong>About Phone</strong> or <strong>System Update</strong>.</li>
+                <li>Look for the <strong>Android Version</strong> number.</li>
+            </ul>
+
+            <p>If the number reads 10, 9, 8, or lower, your apps are running on borrowed time. While your phone will still be able to make traditional cellular voice calls and send basic text messages, its life as a smart device is officially coming to a close. Tech experts highly recommend shopping for a newer budget phone before the full cutoff hits later this month.</p>
+        </main>
+
+        <!-- Right Side: Sidebar with more pictures and widgets -->
+        <aside class="sidebar">
+            <div class="sidebar-widget">
+                <h4>E-Waste Concerns</h4>
+                <!-- Image 4 -->
+                <img class="story-image" style="margin-bottom: 10px;" src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=500&q=80" alt="Cyber security background digital concept">
+                <p style="font-size: 14px; margin-bottom: 0;">Consumer groups warn that this sudden software change will force millions of perfectly working gadgets straight into trash dumps simply because the apps refuse to load.</p>
+            </div>
+
+            <div class="sidebar-widget">
+                <h4>Popular Affected Devices</h4>
+                <p style="font-size: 14px;">These highly popular older devices cannot be upgraded past Android 10 officially:</p>
+                <ul style="font-size: 13px; margin-left: 15px; margin-top: 10px;">
+                    <li>Samsung Galaxy S10 / Note 10</li>
+                    <li>Google Pixel 4 & 4 XL</li>
+                    <li>Xiaomi Redmi Note 8</li>
+                    <li>OnePlus 7 Pro</li>
+                    <li>A wide range of budget tablets</li>
+                </ul>
+            </div>
+
+            <div class="sidebar-widget">
+                <h4>Need Help?</h4>
+                <!-- Image 5 -->
+                <img class="story-image" style="margin-bottom: 10px;" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=500&q=80" alt="Person typing on a computer keyboard">
+                <p style="font-size: 14px; margin-bottom: 0;">Back up your pictures and personal contacts immediately to a computer or memory card before your sync access is pulled by the network servers.</p>
+            </div>
+        </aside>
+
+    </div>
+
+    <!-- Footer Area -->
+    <footer>
+        <p>&copy; 2026 TechEveryday News Network. All rights reserved. This page is a complete demonstration simulation for presentation purposes.</p>
+    </footer>
+</div>
+
+</body>
+</html>
